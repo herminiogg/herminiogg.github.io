@@ -23,7 +23,7 @@ lang: en
     </div>
 </div>
 
-#### Upcoming
+#### 2026
 <div class="references">
     <div class="reference">
         <div class="mainInformation">
@@ -36,15 +36,13 @@ lang: en
                 <span class="typeOfVenueTitle conference">Conference</span>
             </div>
             <div class="links">
+                <a href="../../research/bibtex/Garcia-Gonzalez26d.bib" title="Download BibTeX"><i class="fa fa-cloud-download fa-2x"></i></a>
                 <a href="https://docs.google.com/presentation/d/1cLhSp7SRATdmJYCJqFzEAIz7csu1ccVd_1Hu7QapAzs/edit?usp=sharing" title="Download slides"><i class="fa fa-file-powerpoint-o fa-2x"></i></a>
-                <a href="../../research/papers/ehri-chat-rage-kg-camera-ready.pdf" title="Download preprint"><i class="fa fa-file-pdf-o fa-2x"></i></a>
+                <a href="https://ceur-ws.org/Vol-4312/paper8.pdf" title="Download from CEUR-WS"><i class="ai ai-ceur ai-2x"></i></a>
+                <a href="https://doi.org/10.83095/ceurws_04312_002" title="DOI link"><i class="ai ai-doi ai-2x"></i></a>
             </div>
         </div>
     </div>
-</div>
-
-#### 2026
-<div class="references">
     <div class="reference">
         <div class="mainInformation">
             <span class="title">Generating CodeMeta through declarative mapping rules: An open-ended approach using ShExML</span>
